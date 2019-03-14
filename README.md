@@ -46,3 +46,28 @@ src/
 ## Author
 
 idirdev
+
+---
+
+## 🇫🇷 Français
+
+Template Next.js entreprise prêt pour la production avec TypeScript, Tailwind CSS, validation Zod des variables d'environnement, mode sombre, health checks et CI/CD.
+
+### Fonctionnalités
+
+- **Next.js 15** avec App Router et sortie standalone
+- **TypeScript** en mode strict
+- **Tailwind CSS v4** pour le style
+- **Zod** pour la validation des variables d'environnement
+- **Mode sombre** avec bascule système (clair/sombre/auto)
+- **En-têtes de sécurité** via middleware
+- **Endpoint de health check** sur `/api/health`
+- **Pipeline CI GitHub Actions** (lint + typecheck + build)
+
+### Démarrage rapide
+
+```bash
+cp .env.example .env.local
+npm install
+npm run dev
+```
